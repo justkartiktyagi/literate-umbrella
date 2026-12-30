@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kartik’s 2027</title>
+<meta name="claude:search" content="A calm 2027 planner with a to-do list, daily habit tracker, weekly view, monthly focus notes and goal money tracker. Soft lotus and sage colors.">
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:wght@400;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#e9eef0;--card:#f8faf9;--ink:#24343d;--soft:#5b6d74;--line:#c9d5d6;--a:#4f7a73;--on:#fff;--lotus:#e8c4cc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#152128;--card:#1d2d35;--ink:#e4edec;--soft:#9db0b4;--line:#344a52;--a:#8cbfb4;--on:#10201d;--lotus:#70475a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#152128;--card:#1d2d35;--ink:#e4edec;--soft:#9db0b4;--line:#344a52;--a:#8cbfb4;--on:#10201d;--lotus:#70475a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Mukta,sans-serif}
+main{max-width:640px;margin:auto;padding:20px 16px 40px}
+h1,h2{font-family:'Gentium Book Plus',serif;margin:0 0 8px}h1{font-size:2.4rem}h2{font-size:1.3rem;margin-top:24px}
+header{border-radius:50% 50% 18px 18px/70px 70px 18px 18px;background:var(--lotus);text-align:center;padding:30px 16px 16px}
+header p{margin:0}
+nav{display:flex;gap:6px;margin:14px 0}nav button{flex:1}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;max-width:100%}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--a);color:var(--on);border-color:var(--a)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--card);border-bottom:1px solid var(--line);padding:9px 10px}
+.row span{flex:1;min-width:130px}.done span{text-decoration:line-through;color:var(--soft)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--a)}
+textarea{width:100%;min-height:90px}small{color:var(--soft)}progress{width:100%;accent-color:var(--a)}
+main{max-width:1080px}
+header{position:relative;overflow:hidden;border-radius:24px;padding:0;text-align:left;background:none}
+header svg{display:block;width:100%;height:230px}header div{position:absolute;top:18px;left:22px;color:#24343d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;align-items:start}
+.box{background:var(--card);border-radius:20px;padding:14px;min-width:0}.box h2{margin-top:0}.wide{grid-column:1/-1}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tiles button{min-height:92px;border:0;color:#24343d;line-height:1.2}
+.tiles button[aria-pressed=true]{outline:3px solid var(--a);color:#24343d}.tiles b{display:block;font-size:1.8rem}
+nav{flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0}
+.beads{display:flex;flex-wrap:wrap;gap:6px}.beads button{width:34px;height:34px;border-radius:50%;padding:0}
+.shelf{display:flex;gap:4px;align-items:flex-end;border-bottom:10px solid #8a6248;min-height:130px;overflow-x:auto}
+.shelf button{writing-mode:vertical-rl;height:120px;border:0;color:#fff;border-radius:4px 4px 0 0;padding:6px}
+.heat{display:grid;grid-template-rows:repeat(7,10px);grid-auto-flow:column;grid-auto-columns:10px;gap:3px;overflow-x:auto}
+.center{text-align:center;font-size:1.4rem}
+body{min-height:100vh;background:radial-gradient(at 10% 0,#f3c9d455,transparent 55%),radial-gradient(at 100% 30%,#9fd0e055,transparent 55%),radial-gradient(at 30% 100%,#c9bdf055,transparent 55%),var(--bg);background-attachment:fixed}
+.box,.row,nav{background:color-mix(in srgb,var(--card) 62%,transparent);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);border:1px solid #ffffff55}
+.box{box-shadow:inset 0 1px 0 #fff8,0 12px 32px #1a3a4a22}.row{border-radius:12px;margin-top:6px}
+button{transition:transform .15s}button:hover{transform:translateY(-2px)}button:active{transform:scale(.95)}
+button[aria-pressed=true],.tiles button{box-shadow:inset 0 12px 14px -8px #fffc,0 6px 14px #1a3a4a2a}
+nav{border-radius:18px;padding:8px;z-index:5}
+#gate{display:none;max-width:360px;margin:12vh auto}#gate input,#gate button{width:100%;margin-top:8px}.out #gate{display:block}.out main{display:none}
+@media(min-width:900px){main{max-width:1200px;padding-left:180px}nav{position:fixed;left:max(16px,calc(50% - 590px));top:20px;flex-direction:column;width:145px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style></head><body><section id="gate" class="box"><h2>Kartik’s 2027</h2><input id="u" placeholder="Username" autocomplete="username"><input id="pw" type="password" placeholder="Password (8+ characters)" autocomplete="current-password"><input id="code" placeholder="Invite code (new account only)"><button id="login">Log in</button><button id="register">Create account</button><p id="msg" role="alert"></p></section>
+<main>
+<header><svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="230" fill="#f6dcd4"/><circle cx="450" cy="95" r="44" fill="#ffd58a"/>
+<path d="M0 150Q120 85 260 145T600 120V230H0Z" fill="#a9c6c0"/><path d="M0 175Q180 125 340 172T600 160V230H0Z" fill="#7ea898"/>
+<g fill="#fbf6ee"><path d="M418 160V118Q440 70 462 118V160Z"/><path d="M394 160V132Q406 108 418 132V160ZM462 160V132Q474 108 486 132V160Z"/></g><path d="M440 94V66l18 7-18 7" stroke="#8a6248" fill="#e58b5a"/>
+<path d="M0 196Q300 172 600 196V230H0Z" fill="#8fbcd0"/>
+<g fill="#e88fa8"><path id="l" d="M90 205q-22-4-24-20 16 0 24 20-12-22 0-34 12 12 0 34 8-20 24-20-2 16-24 20"/><use href="#l" x="70" y="12"/><use href="#l" x="420" y="6"/></g></svg>
+<div><h1>Hare Krishna, Kartik</h1><p>One good day at a time.</p></div></header>
+<nav id="nav"></nav><div id="view"></div>
+<p><small id="sync"></small> <button id="out">Log out</button></p>
+</main>
+<script>
+const KEY='kartik2027';
+let S={tasks:[],habits:{},notes:{},money:[]};
+let token=localStorage.getItem('token'),pending,dirty=localStorage.getItem('dirty')==='1';
+const status=t=>{document.getElementById('sync').textContent=t};
+const api=async(path,method,body)=>{const r=await fetch('/api/'+path,{method,headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:body&&JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok){if(r.status===401&&path==='data')logout();throw new Error(j.error||'Request failed')}return j};
+const push=async()=>{clearTimeout(pending);try{const sent=JSON.stringify(S);await api('data','PUT',S);if(sent===JSON.stringify(S)){dirty=false;localStorage.removeItem('dirty');status('Saved to cloud')}}catch(e){status('Not synced yet')}};
+const save=()=>{dirty=true;localStorage.setItem('dirty','1');localStorage.setItem(KEY,JSON.stringify(S));status('Saving…');clearTimeout(pending);pending=setTimeout(push,700)};
+function logout(){localStorage.clear();location.reload()}
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const dt=s=>new Date(s+'T12:00');
+let day=iso(new Date());if(day<'2027-01-01')day='2027-01-01';
+let tab='Today',month=0,edit=null;
+const HABITS=['16 rounds','30 min spiritual reading','30 min hearing','Gym (Mon–Sat)','15 min happy family chat','Freelancing or AI study'];
+const MONTHS=[['January','Start the gym and build your portfolio with 2 projects'],['February','Make freelance profiles and send 5 proposals a week'],['March','Land your first small client'],['April','Build one AI feature project to show off'],['May','Check salary progress and update your resume'],['June','Apply to better jobs if a raise toward ₹30k looks unlikely'],['July','Review the half year and raise your freelance rates'],['August','Find repeat clients'],['September','Compare cars, loans and running costs with Dad'],['October','Prepare for your appraisal with a list of wins'],['November','Finalise the car budget and down payment'],['December','Celebrate, thank your family and plan 2028']];
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const btn=(t,f,on)=>{const b=el('button',{textContent:t,onclick:f,type:'button'});if(on!==undefined)b.setAttribute('aria-pressed',on);return b};
+const go=()=>{save();render()};
+
+function taskRow(t){
+ const c=el('input',{type:'checkbox',checked:t.done,ariaLabel:'Done: '+t.text,onchange:()=>{t.done=c.checked;go()}});
+ return el('div',{className:'row'+(t.done?' done':'')},c,el('span',{},t.text,el('br'),el('small',{textContent:t.cat+', '+t.date})),
+  btn('Edit',()=>{edit=t.id;tab='Tasks';render()}),
+  btn('Delete',()=>{S.tasks=S.tasks.filter(x=>x!==t);if(edit===t.id)edit=null;go()}));
+}
+function taskForm(){
+ const old=S.tasks.find(t=>t.id===edit);
+ const text=el('input',{placeholder:'Add a task',value:old?old.text:'',ariaLabel:'Task'});
+ const date=el('input',{type:'date',value:old?old.date:day,ariaLabel:'Date'});
+ const cat=el('select',{ariaLabel:'Category'},...['Office','Freelance','Learning','Health','Spiritual','Family','Other'].map(x=>el('option',{textContent:x})));
+ if(old)cat.value=old.cat;
+ const add=()=>{if(!text.value.trim()||!date.value)return;const v={text:text.value.trim(),date:date.value,cat:cat.value};
+  old?Object.assign(old,v):S.tasks.push({id:Date.now(),done:false,...v});edit=null;go()};
+ text.onkeydown=e=>{if(e.key==='Enter')add()};
+ return el('div',{className:'row'},text,date,cat,btn(old?'Save task':'Add task',add));
+}
+const views={
+Today(v){
+ const pick=el('input',{type:'date',value:day,ariaLabel:'Choose day',onchange:()=>{if(pick.value){day=pick.value;render()}}});
+ v.append(pick,el('h2',{textContent:'To-do'}),taskForm());
+ const list=S.tasks.filter(t=>t.date===day||(!t.done&&t.date<day)).sort((a,b)=>a.done-b.done);
+ v.append(...list.map(taskRow));if(!list.length)v.append(el('p',{textContent:'Nothing yet. Add one thing that matters today.'}));
+ v.append(el('h2',{textContent:'Daily habits'}));
+ const h=S.habits[day]||{};
+ HABITS.forEach(n=>{const c=el('input',{type:'checkbox',checked:!!h[n],onchange:()=>{(S.habits[day]=S.habits[day]||{})[n]=c.checked;save()}});
+  v.append(el('label',{className:'row'},c,el('span',{textContent:n})))});
+ const off=[0,6].includes(dt(day).getDay()),sun=dt(day).getDay()===0;
+ v.append(el('h2',{textContent:'Your rhythm'}));
+ [['5:00','Wake up'],['5:15–6:15',sun?'Rest, no gym':'Gym'],['6:15–8:30','Help Mom and get ready'],[off?'Daytime':'Office and travel',off?'4–5 focused hours of freelancing and AI':'Hearing and reading on the way'],['Evening',off?'Family time and chanting':'Chanting, dinner, family chat'],['11:00','Sleep (10:30 when you can)']].forEach(([a,b])=>v.append(el('div',{className:'row'},el('strong',{textContent:a}),el('span',{textContent:b}))));
+},
+Week(v){
+ const s=dt(day);s.setDate(s.getDate()-(s.getDay()+6)%7);
+ const shift=n=>()=>{const d=dt(day);d.setDate(d.getDate()+n);day=iso(d);render()};
+ v.append(el('div',{className:'row'},btn('Previous week',shift(-7)),btn('Next week',shift(7))));
+ for(let i=0;i<7;i++){const d=new Date(s);d.setDate(s.getDate()+i);const k=iso(d),done=HABITS.filter(n=>(S.habits[k]||{})[n]).length;
+  v.append(el('h2',{textContent:d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'})}),
+  el('div',{className:'row'},el('span',{textContent:done+' of 6 habits'}),btn('Open day',()=>{day=k;tab='Today';render()})),...S.tasks.filter(t=>t.date===k).map(taskRow));}
+},
+Months(v){
+ const grid=el('div',{className:'row'},...MONTHS.map((m,i)=>btn(m[0].slice(0,3),()=>{month=i;render()},i===month)));
+ const note=el('textarea',{value:S.notes[month]||'',placeholder:'Wins, lessons, plans',ariaLabel:'Month notes',oninput:()=>{S.notes[month]=note.value;save()}});
+ v.append(grid,el('h2',{textContent:MONTHS[month][0]}),el('p',{textContent:MONTHS[month][1]}),note);
+},
+Goals(v){
+ const total=S.money.reduce((a,m)=>a+m.amt,0);
+ v.append(el('h2',{textContent:'Car down payment'}),el('p',{textContent:'₹'+total.toLocaleString('en-IN')+' saved of ₹2,50,000. Dream goal: the full ₹10,00,000.'}),el('progress',{max:250000,value:total}));
+ const src=el('input',{placeholder:'Client or source',ariaLabel:'Source'}),amt=el('input',{type:'number',min:1,placeholder:'Amount saved ₹',ariaLabel:'Amount'});
+ v.append(el('div',{className:'row'},src,amt,btn('Add saving',()=>{if(+amt.value>0){S.money.push({src:src.value||'Freelance',amt:+amt.value});go()}})));
+ S.money.forEach((m,i)=>v.append(el('div',{className:'row'},el('span',{textContent:m.src+': ₹'+m.amt.toLocaleString('en-IN')}),btn('Delete',()=>{S.money.splice(i,1);go()}))));
+ v.append(el('h2',{textContent:'By December'}));
+ ['Salary from ₹17k to about ₹30k in hand','Help Dad buy his car','Look good and feel strong','Chant 16 rounds daily, with reading and hearing','Talk happily with family; breathe before replying','Join one new group or activity and stay open to love'].forEach((g,i)=>{
+  const c=el('input',{type:'checkbox',checked:!!S.notes['g'+i],onchange:()=>{S.notes['g'+i]=c.checked;save()}});
+  v.append(el('label',{className:'row'},c,el('span',{textContent:g})))});
+}};
+function render(){
+ nav.replaceChildren(...Object.keys(views).map(n=>btn(n,()=>{tab=n;render()},n===tab)));
+ view.replaceChildren();views[tab](view);
+}
+const box=(title,...k)=>el('section',{className:'box'},el('h2',{textContent:title}),...k);
+for(const k of ['rounds','water','mood','wheel'])S[k]=S[k]||{};S.books=S.books||[{t:'Bhagavad Gita',p:0}];
+const mark=(n,v)=>{(S.habits[day]=S.habits[day]||{})[n]=v};
+const count=k=>HABITS.filter(n=>(S.habits[k]||{})[n]).length;
+let left=1500,timer=null;
+function tree(){const n=Object.keys(S.habits).reduce((a,k)=>a+count(k),0),leaves=Math.min(150,n);
+ let c='';for(let i=0;i<leaves;i++){const r=62*Math.sqrt((i+1)/150),q=i*2.4;c+=`<circle cx="${100+r*1.3*Math.cos(q)}" cy="${80+r*Math.sin(q)}" r="7" fill="${i%5?'#7ea898':'#e88fa8'}"/>`}
+ const d=el('div');d.innerHTML=`<svg viewBox="0 0 200 200" width="100%" height="200" role="img" aria-label="Habit tree"><path d="M94 190L97 100 70 72M100 120L132 76M99 105V55" stroke="#8a6248" stroke-width="7" fill="none" stroke-linecap="round"/>${c}<ellipse cx="100" cy="192" rx="70" ry="7" fill="#a9c6c0"/></svg>`;
+ return box('Your bhakti tree',d,el('small',{textContent:n+' habits done. Each one grows a leaf.'}))}
+views.Today=v=>{
+ const g=el('div',{className:'grid'});
+ const pick=el('input',{type:'date',value:day,ariaLabel:'Choose day',onchange:()=>{if(pick.value){day=pick.value;render()}}});
+ const r=S.rounds[day]||0;
+ const beads=el('div',{className:'beads'},...Array.from({length:16},(_,i)=>btn(i+1,()=>{const n=r===i+1?i:i+1;S.rounds[day]=n;mark('16 rounds',n===16);go()},i<r)));
+ const colors=['#f3d5dc','#d6e7f2','#e4dcf2','#d9ead8','#f6e3c5','#f1d9cc'],icons=['📿','📖','🎧','💪','🏡','💻'];
+ const tiles=el('div',{className:'tiles'},...HABITS.map((n,i)=>{const on=!!(S.habits[day]||{})[n];const b=btn('',()=>{mark(n,!on);if(!i)S.rounds[day]=on?0:16;go()},on);b.style.background=colors[i];b.append(el('b',{textContent:on?'🌸':icons[i]}),n);return b}));
+ const w=S.water[day]||0,glass=el('div');
+ glass.innerHTML=`<svg viewBox="0 0 100 110" width="100%" height="110" aria-hidden="true"><rect x="28" y="${105-w*12}" width="44" height="${w*12}" fill="#8fbcd0"/><path d="M26 5L28 105H72L74 5" fill="none" stroke="currentColor" stroke-width="3"/></svg>`;
+ const list=S.tasks.filter(t=>t.date===day||(!t.done&&t.date<day)).sort((a,b)=>a.done-b.done);
+ const clock=el('div',{className:'center'}),show=()=>clock.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');show();
+ clearInterval(timer);timer=null;
+ const start=btn('Start or pause',()=>{if(timer){clearInterval(timer);timer=null}else timer=setInterval(()=>{if(left>0)left--;show()},1000)});
+ const plan=[0,6].includes(dt(day).getDay())?[['5:00','Wake','#f6e3c5'],['5:15',dt(day).getDay()?'Gym':'Rest','#d9ead8'],['6:15','Help Mom','#f1d9cc'],['9:00','Freelance, 4–5 hrs','#d6e7f2'],['Evening','Family and chanting','#f3d5dc'],['11:00','Sleep','#e4dcf2']]:[['5:00','Wake','#f6e3c5'],['5:15','Gym','#d9ead8'],['6:15','Help Mom','#f1d9cc'],['8:30','Travel and office','#d6e7f2'],['9:00 pm','Chanting and family','#f3d5dc'],['11:00','Sleep','#e4dcf2']];
+ const line=el('div',{className:'tiles'},...plan.map(([t,n,c])=>{const d=el('div',{className:'box'},el('strong',{textContent:t}),el('br'),n);d.style.cssText='color:#24343d;background:'+c;return d}));
+ g.append(box('Japa: '+r+' of 16 rounds',pick,el('p'),beads),box('Habits',tiles),tree(),
+  box('To-do',taskForm(),...list.map(taskRow),...(list.length?[]:[el('p',{textContent:'Add one thing that matters today.'})])),
+  box('Water: '+w+' of 8 glasses',glass,btn('Add a glass',()=>{S.water[day]=Math.min(8,w+1);go()}),' ',btn('Remove one',()=>{S.water[day]=Math.max(0,w-1);go()})),
+  box('How do you feel?',el('div',{className:'center'},...['😞','😕','😐','🙂','😄'].map(m=>btn(m,()=>{S.mood[day]=m;go()},S.mood[day]===m)))),
+  box('Focus timer',clock,start,' ',btn('Reset',()=>{left=1500;render()})),
+  Object.assign(box('Your day',line),{className:'box wide'}));
+ v.append(g)};
+views.Books=v=>{
+ const t=el('input',{placeholder:'Book name',ariaLabel:'Book name'}),c=['#8a4f5c','#4f7a73','#56688a','#a06b3f'];
+ v.append(box('Your library',el('div',{className:'shelf'},...S.books.map((b,i)=>{const s=btn(b.t,()=>{});s.style.background=c[i%4];return s})),el('div',{className:'row'},t,btn('Add book',()=>{if(t.value.trim()){S.books.push({t:t.value.trim(),p:0});go()}})),
+ ...S.books.map((b,i)=>{const n=el('input',{type:'number',min:0,value:b.p,ariaLabel:'Page reached in '+b.t,onchange:()=>{b.p=+n.value;save()}});return el('div',{className:'row'},el('span',{textContent:b.t}),'Page',n,btn('Delete',()=>{S.books.splice(i,1);go()}))})))};
+const oldGoals=views.Goals;
+views.Goals=v=>{oldGoals(v);
+ const areas=['Career','Money','Health','Spirit','Family','Love'],val=a=>S.wheel[a]??5;
+ const pt=(i,r)=>[130+r*Math.sin(i*Math.PI/3),110-r*Math.cos(i*Math.PI/3)].join();
+ const d=el('div');d.innerHTML=`<svg viewBox="0 0 260 220" width="100%" height="220" fill="currentColor" aria-label="Life wheel"><polygon points="${areas.map((_,i)=>pt(i,80))}" fill="none" stroke="#a9c6c0"/><polygon points="${areas.map((a,i)=>pt(i,val(a)*8))}" fill="#e88fa8" fill-opacity=".5"/>${areas.map((a,i)=>{const [x,y]=pt(i,100).split(',');return `<text x="${x}" y="${y}" text-anchor="middle" font-size="12">${a}</text>`}).join('')}</svg>`;
+ const cells=el('div',{className:'heat'});for(let i=0;i<365;i++){const x=new Date(2027,0,1+i,12),k=iso(x),c=el('i',{title:k});c.style.background=count(k)?`rgba(79,122,115,${.25+count(k)/8})`:'var(--line)';cells.append(c)}
+ v.append(box('Life wheel',d,...areas.map(a=>{const s=el('input',{type:'range',min:1,max:10,value:val(a),onchange:()=>{S.wheel[a]=+s.value;go()}});return el('label',{className:'row'},el('span',{textContent:a}),s)})),box('Your 2027 consistency',cells))};
+
+const full=views.Today,part=ids=>v=>{const t=el('div');full(t);const all=[...t.firstChild.children];v.append(el('div',{className:'grid'},...ids.map(i=>all[i])))};
+const P={Home:full,Japa:part([0,2]),Tasks:part([3,7]),Wellness:part([1,4,5,6]),Week:views.Week,Months:views.Months,Books:views.Books,Goals:views.Goals};
+for(const k in views)delete views[k];Object.assign(views,P);tab='Home';
+async function boot(){
+ if(!token){document.body.classList.add('out');return}
+ try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{});if(dirty)await push();if(!dirty)Object.assign(S,await api('data','GET'));status('Synced')}catch(e){status('Offline copy')}
+ render()}
+async function enter(mode){try{const j=await api('auth','POST',{mode,username:u.value.trim(),password:pw.value,code:code.value});token=j.token;localStorage.setItem('token',token);document.body.classList.remove('out');boot()}catch(e){msg.textContent=e.message}}
+login.onclick=()=>enter('login');register.onclick=()=>enter('register');out.onclick=async()=>{if(dirty)await push();if(!dirty||confirm('Unsynced changes will be lost. Log out?'))logout()};
+document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&token){if(dirty)return push();try{const d=await api('data','GET');if(!dirty){Object.assign(S,d);render()}}catch(e){}}});
+boot();
+</script></body></html>
